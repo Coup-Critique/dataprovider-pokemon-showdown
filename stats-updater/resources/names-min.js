@@ -238,4 +238,7 @@
   gen9resetmons: "[Gen 9] Resetmons",
   gen9championsrosterranchrumble: "[Gen 9 Champions] Roster Ranch Rumble",
   gen9championsnationaldex: "[Gen 9 Champions] National Dex",
+  gen9typemons: "[Gen 9] Typemons",
+  gen9nationaldexpokebilitiesaaa: "[Gen 9] National Dex Pokebilities AAA",
+  gen1su: "[Gen 1] SU",
 };
