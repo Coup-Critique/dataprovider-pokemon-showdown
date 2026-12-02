@@ -241,4 +241,7 @@
   gen9typemons: "[Gen 9] Typemons",
   gen9nationaldexpokebilitiesaaa: "[Gen 9] National Dex Pokebilities AAA",
   gen1su: "[Gen 1] SU",
+  gen9championsbssregmd: "[Gen 9 Champions] BSS Reg M-D",
+  gen9championsvgc2026regmd: "[Gen 9 Champions] VGC 2026 Reg M-D",
+  gen9championsvgc2026regmdbo3: "[Gen 9 Champions] VGC 2026 Reg M-D (Bo3)",
 };
