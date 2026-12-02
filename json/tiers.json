@@ -6,9 +6,9 @@
 		"playable": false
 	},
 	{
-		"name": "Champions Duo Règlement M-C",
+		"name": "Champions Duo Règlement M-D",
 		"shortName": "Champions Duo",
-		"usageName": "championsvgc2026regmc",
+		"usageName": "championsvgc2026regmd",
 		"playable": true,
 		"official": true,
 		"champions": true,
@@ -20,9 +20,9 @@
 		]
 	},
 	{
-		"name": "Champions Solo Règlement M-C",
+		"name": "Champions Solo Règlement M-D",
 		"shortName": "Champions Solo",
-		"usageName": "championsbssregmc",
+		"usageName": "championsbssregmd",
 		"champions": true,
 		"official": true,
 		"main": true,
