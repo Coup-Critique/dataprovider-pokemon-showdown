@@ -68,88 +68,99 @@ jobs: #this section contains the tasks / jobs that must be executed
       - name: Update tags
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "tags.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "tags.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTags.js") || echo "No changes for tags.json"
+           node db/importTags.js"; else
+          echo "No changes for tags.json"; fi
 
       - name: Update tiers
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "tiers.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "tiers.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTiers.js") || echo "No changes for tiers.json"
+           node db/importTiers.js"; else
+          echo "No changes for tiers.json"; fi
 
       - name: Update natures
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "natures.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "natures.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importNatures.js") || echo "No changes for natures.json"
+           node db/importNatures.js"; else
+          echo "No changes for natures.json"; fi
 
       - name: Update types
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "types.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "types.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTypes.js") || echo "No changes for types.json"
+           node db/importTypes.js"; else
+          echo "No changes for types.json"; fi
 
       - name: Update abilities
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "abilities.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "abilities.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importAbilities.js") || echo "No changes for abilities.json"
+           node db/importAbilities.js"; else
+          echo "No changes for abilities.json"; fi
 
       - name: Update items
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "items.json" --quiet && 
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "items.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importItems.js") || echo "No changes for items.json"
+           node db/importItems.js"; else
+          echo "No changes for items.json"; fi
 
       - name: Update moves
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "moves.json" && 
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "moves.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importMoves.js") || echo "No changes for moves.json"
+           node db/importMoves.js"; else
+          echo "No changes for moves.json"; fi
 
       - name: Update pokemons
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "pokemons.json" --quiet && 
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "pokemons.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemon.js") || echo "No changes for pokemons.json"
+           node db/importPokemon.js"; else
+          echo "No changes for pokemons.json"; fi
 
       - name: Update learns
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "learns.json" --quiet && 
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
+          if git diff HEAD HEAD^ --name-only | grep --quiet "learns.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemonMoves.js") || echo "No changes for learns.json"
+           node db/importPokemonMoves.js"; else
+          echo "No changes for learns.json"; fi
 
       - name: Update pokemon tiers
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "pokemonTier.json" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "pokemonTier.json"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemonTier.js") || echo "No changes for pokemons.json"
+           node db/importPokemonTier.js"; else
+          echo "No changes for pokemonTier.json"; fi
 
       - name: Update usages
         if: env.old_hash != env.new_hash
         run: >
-          git diff HEAD HEAD^ --name-only | grep "usages" --quiet &&
-          (ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
+          if git diff HEAD HEAD^ --name-only | grep --quiet "usages"; then
+          ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importUsages.js &&
-           nq -c node db/importOfficialUsages.js") || echo "No changes for usages"
+           node db/importUsages.js &&
+           node db/importOfficialUsages.js"; else
+          echo "No changes for usages"; fi

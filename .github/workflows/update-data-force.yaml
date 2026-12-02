@@ -37,75 +37,75 @@ jobs:
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTags.js"
+           node db/importTags.js"
 
       - name: Update tiers
         if: "${{ github.event.inputs.entity == 'tiers' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTiers.js"
+           node db/importTiers.js"
 
       - name: Update natures
         if: "${{ github.event.inputs.entity == 'natures' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importNatures.js"
+           node db/importNatures.js"
 
       - name: Update types
         if: "${{ github.event.inputs.entity == 'types' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importTypes.js"
+           node db/importTypes.js"
 
       - name: Update abilities
         if: "${{ github.event.inputs.entity == 'abilities' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importAbilities.js"
+           node db/importAbilities.js"
 
       - name: Update items
         if: "${{ github.event.inputs.entity == 'items' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importItems.js"
+           node db/importItems.js"
 
       - name: Update moves
         if: "${{ github.event.inputs.entity == 'moves' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importMoves.js"
+           node db/importMoves.js"
 
       - name: Update pokemons
         if: "${{ github.event.inputs.entity == 'pokemons' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemon.js"
+           node db/importPokemon.js"
 
       - name: Update learns
         if: "${{ github.event.inputs.entity == 'learns' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemonMoves.js"
+           node db/importPokemonMoves.js"
 
       - name: Update pokemon tiers
         if: "${{ github.event.inputs.entity == 'pokemon tiers' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importPokemonTier.js"
+           node db/importPokemonTier.js"
 
       - name: Update usages
         if: "${{ github.event.inputs.entity == 'usages' || github.event.inputs.entity == 'all' }}"
         run: >
           ssh -p ${{ secrets.PORT }} ${{ secrets.USERNAME }}@${{ secrets.HOST }} -o StrictHostKeyChecking=no 
           "cd ${{ secrets.REMOTE_PATH }} &&
-           nq -c node db/importUsages.js &&
-           nq -c node db/importOfficialUsages.js"
+           node db/importUsages.js &&
+           node db/importOfficialUsages.js"
