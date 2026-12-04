@@ -244,4 +244,11 @@
   gen9championsbssregmd: "[Gen 9 Champions] BSS Reg M-D",
   gen9championsvgc2026regmd: "[Gen 9 Champions] VGC 2026 Reg M-D",
   gen9championsvgc2026regmdbo3: "[Gen 9 Champions] VGC 2026 Reg M-D (Bo3)",
+  gen9championsdoublesou: "[Gen 9 Champions] Doubles OU",
+  gen9touhoumonsrandombattle: "[Gen 9] Touhoumons Random Battle",
+  gen9petmodsshalloween: "[Gen 9] Pet Mods's Halloween!",
+  gen9petmodsshalloweenrandombattle:
+    "[Gen 9] Pet Mods's Halloween! Random Battle",
+  gen9touhoumons: "[Gen 9] Touhoumons",
+  gen9touhoumonsdoubles: "[Gen 9] Touhoumons Doubles",
 };
