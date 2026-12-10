@@ -251,4 +251,9 @@
     "[Gen 9] Pet Mods's Halloween! Random Battle",
   gen9touhoumons: "[Gen 9] Touhoumons",
   gen9touhoumonsdoubles: "[Gen 9] Touhoumons Doubles",
+  gen9championsalmostanyability: "[Gen 9 Champions] Almost Any Ability",
+  gen9championsbalancedhackmons: "[Gen 9 Champions] Balanced Hackmons",
+  gen9championsgodlygift: "[Gen 9 Champions] Godly Gift",
+  gen9championsmixandmega: "[Gen 9 Champions] Mix and Mega",
+  gen9championsstabmons: "[Gen 9 Champions] STABmons",
 };
